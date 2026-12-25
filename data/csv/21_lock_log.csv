@@ -1,0 +1,19 @@
+﻿"Files hashed before comparison and decisions taken before and after the second rating was opened. Condensed on 2026-12-25 from the full internal log: file paths, unused drafts and working notes are omitted. The full log is held by the authors. Model versions are in the AI use log.",,,
+,,,
+Date,File,SHA-256,What it is
+2026-09-07,First rating (R1),eded855fda33e163b78e659efeff120b1b927b3c21dcfb9bcdcea88333a80ada,Locked. AI-drafted and checked by the first author.
+2026-09-29,Language-model rating (R3),e78f46806e84ac956e4ef66cf866d2d4834aba4c967dcb358e7232224db35bde,Sixteen first-round studies. Secondary comparison only.
+2026-11-22,"Second rating (R2), AI draft",68c4303876e6fe69c620e184a5b6839b01d1dfe50cc5b1a740d9699e24dc9cd9,"Drafted by an AI tool (OpenAI Codex) from the rater package. The work folder shows no access to R1, R3 or the consensus. Hashed on receipt, scores not opened."
+2026-11-22,"Second rating (R2), rating of record",a45cb8967cc2d9e51a4b5d43cf063aa76f73aaad9a8a0de844578c75fa70d030,"Revised version. Four scores changed: S04 W from U to 0 and L from 0 to 1; S12 W from U to 0; S17 W from U to 0. The second author reviewed the draft against the complete reports and made these four changes (confirmed by the second author to the first author, 2026-12-25)."
+2026-11-22,Analysis plan,a81fbfffd7dd9a749ad31c141caf211c0604b77e0912c85b3639ebcb1cb6b4de,Frozen after R2 was returned and before any R2 score was seen or compared with R1.
+2026-11-22,R1 for S23 and S24,1390e46625d4ad9e7d2807080602ed70710e0c53524c9319d7f088416452fcdb,Drafted before any R2 score was seen. Verified by the first author without changes after R2 was opened.
+2026-11-22,Disclosure,n/a,"Before R2 was opened, the analyst saw ten lines of evidence snippets from the drafting tool for S03, S05, S06 and S07. These contained no scores, and the R1 scores of these studies had been locked since 2026-09-07."
+2026-11-22 13:07,R1 of record,n/a,A working copy of R1 differs from the locked file in two items: S03 W (0 against 2) and S09 W (1 against 0). The locked file is primary. The working copy is used as a sensitivity analysis.
+2026-11-22 13:07,Decision before R2 was opened,n/a,S23 and S24 excluded from all agreement statistics because their R1 scores had not been verified.
+2026-11-22 13:07,Decision before R2 was opened,n/a,"R1 does not record the sections checked for each zero, whereas R2 does. No additional pass was made. The asymmetry is reported in the paper."
+2026-11-22 13:07,"Agreement script, elers_agreement.py",b5353e728337ccd16d5ba1b45f8fcdafc299430bb136ef7355f8afb08f03a007,Locked before R2 was opened.
+2026-11-22 13:08,R2 opened,n/a,Opened for the first time by running the locked script.
+2026-11-22 13:08,Agreement results,cef3261287ab186373f2f8fb025046da31a1d62393685ec02615cbb91da45b03,Fixed before any consensus discussion.
+2026-11-22,Additional results,b93ca1ea830698ae54fc8dafcc607617a36aad189138d9dcda5565c9a3888350,Added after the plan: ICC bootstrap interval and ranking sensitivity.
+2026-11-22,Consensus proposal,5ed33295799db79dd96688a1da26663febc690cbbeecad3e79aae97e71f9a9cc,"AI-assisted proposal with a rule and evidence for 35 items and 2 eligibility decisions. Confirmed by both raters without changes, as recorded by the first author."
+2026-11-22,Consensus scores,d28472a25b7cf191d01a6c6a3d657a48e9b2018d555790836fd50e667dc76018,Scores of the 21 audited studies printed in Table 4.

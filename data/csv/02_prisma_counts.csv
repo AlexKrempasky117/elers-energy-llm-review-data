@@ -1,0 +1,45 @@
+﻿"Counts behind Figure 1 and Section 2.6. The OpenAlex sweep counts are those after the re-screening of 7 November 2026 (the cascade of 7 September 2026 gave 108 already known, 90 preprints, 182 assessed; see Sweep reassessment).",
+,
+Stage,n
+Database branch,
+Records identified (occurrences),507
+  Scopus,232
+  IEEE Xplore,84
+  ScienceDirect,23
+  Web of Science Core Collection,168
+Duplicate occurrences removed,158
+Records screened (unique),349
+Records excluded at title and abstract,296
+"  no LLM, TSFM, BERT-family or agent intervention",177
+  no energy-market price or trading dimension,38
+  operational application without a market dimension,14
+  transformer-only or non-LLM method,5
+  seven further single-record reasons,7
+"  new Web of Science records (AI-assisted, verified by the first author)",55
+Publisher records assessed for eligibility,53
+Excluded: overlapping reports by the same author team,2
+Studies included from the database branch,51
+,
+Other methods,
+"OpenAlex sweep, records identified",1196
+  already in the screening log or reference list,106
+  records screened,1090
+  excluded at title and abstract,816
+  excluded as preprints or repository manuscripts,91
+  assessed at full-record level,183
+  excluded after assessment,174
+  included,9
+"Citation searching, candidate records after deduplication",98
+  included,0
+,
+Studies included in the review,60
+Complete reports obtained,28
+  database branch,26
+  supplementary branch,2
+Audit-eligible database-branch studies,40
+"  audited (consensus scores, Table 4)",21
+  unassessable: complete report not retrieved,19
+Not audit-eligible or unverified,11
+  no comparator-based evaluation (complete report),3
+  not eligible at consensus,2
+  eligibility unverified (publisher record only),6

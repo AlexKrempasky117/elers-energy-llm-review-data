@@ -1,0 +1,27 @@
+﻿"Supplementary Table S1. Study-role-commodity coding instances by LLM role and commodity market. Cells count coding instances, not unique studies; unique counts by primary commodity are given at the bottom and in Table 1.",,,,,,
+,,,,,,
+Database branch: 54 coding instances across 51 studies (Figure 2 of the paper),,,,,,
+Role \ market,Elec,Oil,Gas/Coal/LNG,Carbon,Cross-comm,Total
+Feature extractor,6,15,1,1,1,24
+Direct forecaster,9,3,0,3,0,15
+Trading agent,4,3,0,0,0,7
+Simulator/explainer,2,0,0,0,2,4
+Data-pipeline component,3,0,0,0,1,4
+Total,24,21,1,4,4,54
+,,,,,,
+Supplementary branch: 9 coding instances across 9 studies (not in Figure 2),,,,,,
+Role \ market,Elec,Oil,Gas/Coal/LNG,Carbon,Cross-comm,Total
+Feature extractor,0,1,0,4,0,5
+Direct forecaster,0,0,0,2,0,2
+Trading agent,2,0,0,0,0,2
+Simulator/explainer,0,0,0,0,0,0
+Data-pipeline component,0,0,0,0,0,0
+Total,2,1,0,6,0,9
+,,,,,,
+"Unique studies by primary commodity, database branch (Table 1 of the paper)",,,,,,
+Electricity,22,,,,,
+Crude oil and refined products,20,,,,,
+Cross-commodity and coupled markets,4,,,,,
+Carbon allowances,4,,,,,
+"Natural gas, coal and LNG",1,,,,,
+Total,51,,,,,

@@ -1,0 +1,11 @@
+﻿"The frozen E-LERS rubric (Table 2 of the paper). Sigma_R = B+S+M+L+W+R (0-12; low 0-4, moderate 5-8, high 9-12); Sigma_D = T+A (0-4), n/a where no trading strategy or deployment claim is reported. U = cannot be assessed from the report, never scored zero.",,,,,
+,,,,,
+Code,Dimension,Score,0 (absent),1 (partial),2 (adequate)
+B,Baseline strength,Research rigour,No energy-appropriate baseline,"Generic deep-learning baseline, not the domain SOTA",Domain SOTA (LEAR+DNN; HAR+GARCH; Autoformer/TFT); target-specific as stated in Section 2.6
+S,Significance testing,Research rigour,None reported,Single pairwise DM or McNemar test,DM/McNemar/SPA across the full comparison set
+M,Multiple-comparison control,Research rigour,None,Informal acknowledgement,Model Confidence Set or family-wise control
+L,Leakage control,Research rigour,Known or plausible train/test overlap unaddressed,"Training cut-off/corpus described, but overlap not empirically excluded; or partial anonymisation/recent-only design","Test window demonstrably postdates the model cut-off, or held-out/anonymised data plus an explicit contamination audit"
+W,Walk-forward validation,Research rigour,Single static split,Limited rolling or repeated holdout,Full rolling-origin / walk-forward
+R,Reproducibility package,Research rigour,None,"Code or data (not both), or on request","Public code and data, fixed seeds, versioned environment"
+T,Transaction-cost realism,Deployment readiness,Gross returns only,Fixed illustrative cost,Market-calibrated costs and slippage
+A,Regulatory auditability,Deployment readiness,None,Acknowledged in discussion,"Deterministic, logged, audit-ready inference"

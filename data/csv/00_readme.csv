@@ -1,0 +1,38 @@
+﻿Supplementary Materials,
+Paper,"Large Language Models and Time-Series Foundation Models in Energy Commodity Trading: A Scoping Review, Evaluation-Rigour Audit, and Regulatory Research Agenda"
+Compiled,2026-11-22. Editorial corrections on 2026-12-16 and 2026-12-25. Screening decisions and ratings unchanged.
+,
+What this file is,"Every record-level artefact behind the review, in one workbook. Each sheet states its own source and date so a reader can trace any number in the paper back to the row that produced it."
+,
+Sheet,Contents
+Search provenance,"Database queries, dates, counts and Web of Science log. The query and export of the initial OpenAlex probe were not preserved."
+PRISMA counts,"Every count of Figure 1 and Section 2.6, both branches, with the arithmetic closing."
+Screening registry,"Every deduplicated record with its decision, reason and evidence basis."
+WoS verification,"The first author's check of the 55 AI-assisted Web of Science exclusions (all confirmed, 2026-11-22)."
+Included studies,"60 studies. The legacy key ren2025 identifies Luo et al. (2025), G271, on coal and oil. The title of S-zhang2025 follows the publisher record."
+Supplementary branch,"Records found by the OpenAlex supplementary sweep and screened on 2026-11-07, including those the 21 Sep registry rebuild had dropped without a decision."
+Sweep reassessment,"The assessed-and-set-aside records, re-screened one by one so every exclusion in the branch carries a reason."
+PRISMA-ScR checklist,All 22 checklist items mapped to the manuscript sections.
+Preprint branch,"What the preprint exclusion costs, measured. None of these are in the corpus."
+Table S1,"Supplementary Table S1: coding instances by role and market, both branches, and unique counts by primary commodity."
+Sweep raw return,"The 1196 records returned by the supplementary OpenAlex sweep, before screening."
+Role-commodity coding,Study-role-commodity coding instances behind the taxonomy figure.
+E-LERS rubric,The frozen v2 rubric with anchors.
+E-LERS scores,"First rating (R1), before consensus. NOT the numbers printed in the paper."
+E-LERS rater 2,"Second rating (R2) of record, drafted with AI and verified by the second author, with evidence and sections checked."
+E-LERS consensus,The consensus scores that the audit table of the paper prints. Start here when checking a number against the paper.
+Agreement,"R1 vs R2 as pre-specified: AC2, weighted kappa, AC1, ICC, bands, per dimension; secondary comparisons."
+Sensitivity,Alternative weighting and leave-one-dimension-out rank stability of the consensus ordering.
+AI use log,"Which tool did what, and what an author verified."
+E-LERS rater 2 eligibility,R2 eligibility decision for each of the 23 packaged studies.
+Consensus log,"Every R1-R2 disagreement with the adopted score, the rule and the evidence."
+Analysis plan,"The frozen analysis plan, verbatim."
+Lock log,"Condensed log of hashes and decisions, in order."
+E-LERS LLM rating,"Language-model rating of the first-round sixteen, secondary comparison only."
+,
+Honest limits,
+Screening,"Single reviewer throughout. No second human screener, so no screening agreement statistic exists."
+Second rating,"Both E-LERS ratings were drafted with AI assistance and verified by an author; the second was produced after the first. The agreement statistics measure whether the rubric is applied consistently by two such ratings, not whether two independent domain experts would converge."
+Full texts,"Complete reports were not obtainable for every included study. Dimensions that could not be assessed are recorded as unassessable, never as zero."
+Three score sets,The paper prints the consensus. R1 and R2 are its inputs and differ from the paper by design; the Consensus log gives every resolution. The language-model rating is a secondary comparison only.
+Audit scope,"The corpus is 60 studies (51 database branch, 9 supplementary). The audit covers the 21 database-branch studies that are audit-eligible and have a complete report; 19 further audit-eligible studies are unassessable. The supplementary branch was not rated."

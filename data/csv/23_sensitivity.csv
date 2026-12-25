@@ -1,0 +1,33 @@
+﻿"Rank stability of the consensus ordering of the 21 audited studies. The one U (G011 L) is counted as 0 for ranking only. Tests the ordering, not the choice of dimensions or anchors.",,
+,,
+Quantity,Value,Detail
+"Weighted Spearman (B,S,L,W 1.5; M,R 0.5)",0.991,
+Weighted: median / max absolute rank change,0.5,3
+"Leave-one-out Spearman, lowest",0.937,without W
+"Leave-one-out Spearman, all","{""B"": 0.969, ""S"": 0.946, ""M"": 0.995, ""L"": 0.971, ""W"": 0.937, ""R"": 0.969}",
+Leave-one-out maximum rank shift,7,
+Median per-study maximum shift,3,
+Median Sigma_R without the self-citation G275,3,"{""low"": 14, ""moderate"": 5, ""high"": 1}"
+,,
+Per study,,
+G126,"Sigma_R 8, rank 2.0, weighted rank 2.0",max leave-one-out shift 0.5
+G014,"Sigma_R 7, rank 3.0, weighted rank 3.0",max leave-one-out shift 0.5
+G161,"Sigma_R 3, rank 11.0, weighted rank 11.0",max leave-one-out shift 4.0
+G091,"Sigma_R 2, rank 16.0, weighted rank 16.5",max leave-one-out shift 1.0
+G090,"Sigma_R 2, rank 16.0, weighted rank 16.5",max leave-one-out shift 1.0
+G001,"Sigma_R 2, rank 16.0, weighted rank 16.5",max leave-one-out shift 1.0
+G100,"Sigma_R 5, rank 5.5, weighted rank 5.5",max leave-one-out shift 3.0
+G227,"Sigma_R 2, rank 16.0, weighted rank 13.0",max leave-one-out shift 4.5
+G092,"Sigma_R 4, rank 8.0, weighted rank 8.0",max leave-one-out shift 1.0
+G250,"Sigma_R 2, rank 16.0, weighted rank 16.5",max leave-one-out shift 1.0
+G101,"Sigma_R 3, rank 11.0, weighted rank 11.0",max leave-one-out shift 4.0
+G275,"Sigma_R 1, rank 20.5, weighted rank 21.0",max leave-one-out shift 3.5
+G120,"Sigma_R 3, rank 11.0, weighted rank 11.0",max leave-one-out shift 4.0
+G274,"Sigma_R 2, rank 16.0, weighted rank 16.5",max leave-one-out shift 1.0
+G011,"Sigma_R 1, rank 20.5, weighted rank 20.0",max leave-one-out shift 3.5
+G085,"Sigma_R 4, rank 8.0, weighted rank 9.0",max leave-one-out shift 3.0
+G094,"Sigma_R 2, rank 16.0, weighted rank 16.5",max leave-one-out shift 4.5
+G099,"Sigma_R 10, rank 1.0, weighted rank 1.0",max leave-one-out shift 0.5
+G241,"Sigma_R 4, rank 8.0, weighted rank 7.0",max leave-one-out shift 7.0
+G006,"Sigma_R 6, rank 4.0, weighted rank 4.0",max leave-one-out shift 1.5
+G136,"Sigma_R 5, rank 5.5, weighted rank 5.5",max leave-one-out shift 3.0

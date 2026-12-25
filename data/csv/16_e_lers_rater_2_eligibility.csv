@@ -1,0 +1,26 @@
+﻿"Second rating, eligibility of the 23 packaged studies (ano = audit-eligible, nie = not eligible).",,,,,,
+,,,,,,
+ID,Record,Key,Eligible,Comparator type,Where in the report,Note
+S01,G126,marchesi2025,ano,"Externý, JSU-DNN","§2.3–2.5, obr. 6–10, príloha A",Pravdepodobnostná day-ahead predikcia.
+S02,G162,ali2026,nie,LLM monolit vs. agentický postup,Abstrakt – reliability a human evaluation,"Retrospektívna diagnostika a hodnotenie kvality vysvetlení. Komparátor existuje, ale pre inú úlohu."
+S03,G014,hornek2025benchmark,ano,"Externý, ElasticNet, XGBoost a sezónne naivné modely","§II–IV, tab. I a III, obr. 1 a príloha",Day-ahead ceny.
+S04,G161,menendezmedina2024,ano,"Externý, VADER a BERT","§2–3, tab. 1–4",Smer ceny po publikovaní správy.
+S05,G091,chen2026,ano,"Externý, GRU, DeepAR a GPT4TS","§5.1–5.4, tab. 2–6",Day-ahead ceny na troch austrálskych trhoch.
+S06,G090,huang2026,ano,"Externý, Autoformer a iné modely","§4.1–4.4, tab. 2 a 5–6",Ceny elektriny na viacerých horizontoch.
+S07,G001,lu2024,ano,"Externý a ablácia, GRU/LSTM a varianty CTSGAN","§V, tab. II–IV","Predikcia cien a ponúk iných účastníkov, bez backtestu obchodnej stratégie."
+S08,G100,fang2023,ano,"Externý a ablácia, BiGRU a 14-RSI","§4, tab. 5–7, obr. 3",Predikcia WTI a spätný test long/short.
+S09,G118,kaplan2023,nie,"Externý, RavenPack, BERT a FinBERT","Evaluation a Results, tab. 4–6",DTW porovnáva súbežné kumulatívne sentimentové skóre s cenou. V tab. 4 chýba preukázaná predikcia na definovaný budúci horizont alebo vyhodnotená obchodná stratégia.
+S10,G227,kaplan2023crudebert,ano,"Externý a naivný, FinBERT, RavenPack ESS a náhodná klasifikácia","§4 Evaluation, tab. 3",Klasifikácia smeru WTI v nasledujúci deň.
+S11,G092,cui2025,ano,"Externý a ablácia, porovnanie stavov a obchodných stratégií","§4.3–4.4, tab. 6–7",Výnosy a riziko obchodnej stratégie WTI.
+S12,G250,guan2022,ano,"Externý a ablácia, TCN a KNN, vstupy len s cenou či textom","Results, tab. 2–3",Klasifikácia smeru ceny zemného plynu.
+S13,G101,li2024,ano,"Externý, ARIMAX, LSTM a ďalšie modely","§2 (Model specification), §3.3, tab. výsledkov DM",Predikcia ceny WTI.
+S14,G275,krempasky2026,ano,"Externý, predikcia Energy Charts","§4.3.1, tab. 4, obr. 1–2",Energy Charts má vlastnú chybu voči realizácii. Porovnávajú sa dva odhady fotovoltiky a zaťaženia.
+S15,G120,jiang2026,ano,"Externý, ARIMA a neurónové modely","§3.3.2, §3.7, tab. 7 a 9",Viackroková predikcia cien uhlíka.
+S16,G274,zhou2025,ano,"Externý a ablácia, LSTM/GRU/TCN a MELLM","§4.1–4.3, tab. 7–12",Predikcia cien uhlíka v Hubei a Šanghaji.
+S17,G011,xiyuan2026,ano,"Externý, klasický Q-learning","§V.A–B, výročný zisk a emisie",Kvantitatívne porovnanie stratégií v simulácii prepojených trhov.
+S18,G085,chen2026a,ano,"Ablácia, LSTM s cenou a numerickými premennými","§3.2, §4.1–4.3, tab. 2–4 a prílohy",Osemtýždňová predikcia ceny ropy.
+S19,G094,wang2026,ano,"Externý a naivný, čisté futures, čisté poistenie a bez hedgingu","§3–4, obr. 5–6","Kvantitatívna evaluácia hedgingu, zahŕňa obchodovanie s futures."
+S20,G099,xu2024,ano,"Externý a ablácia, HAR/GARCH a párové verzie bez OfficialSent","§4.2–4.3 a §6, tab. 4–6 a 14–17",OOS volatilita a porovnanie pravidiel alokácie portfólia podľa výnosu a CER.
+S22,G241,huang2025a,ano,"Externý a ablácia, TFT, NGBoost, CNN–LSTM a XGBoost bez správ","§2.5, §3.2–3.4, §4",Predikcia 5-minútovej ceny a intervalov na vybraných dňoch.
+S23,G006,bui2026,ano,"Externý a naivný, LEAR/DNN a perzistencia","§IV.A–B, tab. II–III",Day-ahead a imbalance predikcia cien.
+S24,G136,xue2025faep,ano,"Externý, GARCH, HAR-CJ a HARQ-L-CJ","§4.1–4.3, obr. 3",Predikcia elektriny. DM je vykázaný pre volatilitu.

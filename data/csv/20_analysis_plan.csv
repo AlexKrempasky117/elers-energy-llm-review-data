@@ -1,0 +1,141 @@
+﻿"The analysis plan as frozen on 2026-11-22 (SHA-256 a81fbfffd7dd9a749ad31c141caf211c0604b77e0912c85b3639ebcb1cb6b4de), verbatim, one line per row."
+""
+Text
+# E-LERS inter-rater agreement: pre-specified analysis plan
+""
+"Status: **frozen on 2026-11-22**, by recording its SHA-256 in `LOCK_LOG.md`. It was frozen after the"
+second rating had been returned but before the analyst had seen any of its scores and before any
+comparison with the first rating. Any later change is reported in the paper as a deviation.
+""
+"## 1. Raters, sets and locking"
+""
+- **R1** is the first author. Its scores are the pre-consensus first-rater scores
+"  (`elers_fulltext_scores.csv`, last modified 2026-09-07, SHA-256 `eded855f…a80ada`), never the"
+  consensus. R1 scores for S23 and S24 do not exist yet; they are produced and hashed before R2's
+"  file is opened. If they are not, S23 and S24 are excluded from every agreement statistic."
+"- **R2** is the second rating. It was drafted by an AI tool (Codex) from the rater package alone, the"
+"  version-3 workbook (first build, SHA-256 `bf4fa9c0…48e6c0`) and the version-2 workbook (SHA-256"
+"  `20ab5945…e92a`), neither of which carries any first-rater score; the tool's work folder shows no"
+"  access to R1, R3 or the consensus. E.K. then reviewed the draft against the complete reports for"
+"  all 21 studies scored and changed four scores in three studies (S04, S12, S17); this is the first"
+  author's statement of 2026-11-22. The rating of record is the revised workbook (SHA-256
+  `a45cb896…d030`); the unrevised draft (SHA-256 `68c43038…c9cd9`) is kept in the lock log.
+"- **R1 and R2 are therefore both AI-drafted, rater-verified ratings.** The agreement statistics"
+  measure how consistently the rubric is applied by two such ratings. They are not an estimate of
+"  the agreement between two independent domain experts, and are not reported as one."
+"- **R3** is the language-model rating frozen on 2026-09-29 (SHA-256 `e78f4680…b35bde`), which exists"
+  for the sixteen studies of the frozen audit only. It is used only as a secondary comparison and
+  never enters the primary statistics.
+"- All statistics are computed by a script committed before R2's file is opened, on the locked"
+"  ratings, **before** any discussion of disagreements. Consensus comes afterwards and never feeds"
+  back into the agreement figures.
+""
+## 2. Eligibility
+""
+- The criterion is a quantitative forecasting or trading task evaluated against an identifiable
+"  comparator. An identifiable comparator is at least one alternative evaluated on the same task, at"
+"  the same horizon and on the same test cases, with the same metric: an external baseline, a naive"
+"  reference used as a forecast (persistence, random walk, historical mean), or an ablation of the"
+"  proposed model. A description of the proposed model's own accuracy, a comparison with figures"
+"  reported elsewhere on other data, or a past value of the target that is not used as a forecast and"
+  evaluated in the same way does not count. Comparator quality is not judged here; it belongs to
+  dimension B.
+"- Each rater records one of: eligible, not eligible, or **unverified**, the last when the available"
+  report does not allow the judgement. Unverified is never counted as not eligible.
+- Nine studies were excluded from the audit by R1 for lacking a comparator. For six of them
+"  (G008, G016, G021, G022, G086, G089) that judgement rested on the publisher record alone, because"
+"  no complete report was ever obtained; for three (G103, G117, G183) a complete report was held."
+  All nine are re-retrieved. R1 then re-records eligibility for all nine on the complete report
+"  under the rule above, and that record is hashed before R2's eligibility sheet is opened. R1's"
+"  original record-level verdict is kept and reported as history, not as a rating."
+- R2 judges eligibility without access to R1's verdicts or reasons. Full blinding is not possible for
+"  the nine: R2 has already seen the 23-study package, so any study added later is identifiable as one"
+"  R1 had excluded. This is reported, and eligibility agreement is described as agreement on this"
+"  specific set of studies, not as an estimate for the corpus."
+- R2 judged the 23 studies under the first-draft wording of this rule (an alternative on the same
+"  data with the same metric) and without the unverified category, which were the terms of the"
+  workbook it was given. R2 did not assess the nine. Agreement on the nine is therefore not part of
+  this rating and is reported as open unless a separate eligibility round is carried out.
+"- On the 23 studies R1 judged eligible, R1 has no variance, so the result is the number of studies"
+"  R2 judges not eligible or unverified, with comparator type and reason for each. On the nine, the"
+  2 × 2 table of R1 against R2 is reported with raw agreement and the number of studies; Cohen's
+  kappa is reported only if both raters use both categories.
+- A study either rater judges not eligible or unverified is excluded from score agreement and listed
+  by name.
+""
+## 3. Units and categories
+""
+"- The item is one study × one dimension. Each rater's entry is one of: a numeric score 0, 1 or 2;"
+  U (cannot be assessed from the report); n/a (dimension not applicable; used for T and A only).
+- **U and n/a are never converted to a number.** They are excluded from score statistics and
+  reported separately.
+""
+## 4. Assessability agreement
+""
+"For each item, both entries are classified as numeric or U (B to R), and as applicable or n/a"
+"(T and A). The cross-tabulation, raw agreement and number of items are reported. This shows whether"
+"the raters disagree about what can be read from a report, which is a different disagreement from"
+disagreeing about the score.
+""
+"## 5. Score agreement, research-rigour dimensions (B, S, M, L, W, R)"
+""
+Computed over items where **both** raters gave a numeric score. The number of items and the number
+of studies contributing are reported with every statistic.
+""
+- Exact agreement and agreement within one scale point.
+"- **Quadratic-weighted Cohen's kappa**, as in the earlier version, for comparability."
+"- **Gwet's AC2 with quadratic weights**, reported as the primary chance-corrected statistic. The"
+"  scale is ordinal, and AC1 is the nominal special case that treats a 0-against-2 disagreement the"
+"  same as a 0-against-1 one. With the same quadratic weights as the weighted kappa, AC2 differs from"
+"  it only in its model of chance agreement, which depends less on the marginal distribution. That"
+"  matters here because most M and L scores are expected to be 0, and a heavily skewed marginal"
+"  depresses kappa even when agreement is high. AC1 is also reported, labelled as nominal, for"
+  continuity with the earlier version only.
+- Per dimension: exact agreement with its number of items. Weighted kappa and AC2 are reported per
+  dimension only where there are at least 10 items and both raters use at least two categories;
+  otherwise raw agreement alone.
+"- Confidence intervals: 95 % percentile bootstrap, resampling studies rather than items, 2,000"
+"  replicates, fixed seed recorded in the script."
+""
+## 6. Total research-rigour score
+""
+"On studies where both raters have six numeric scores: ICC(2,1), two-way random effects, absolute"
+"agreement, single rater; and agreement on the band (low 0–4, moderate 5–8, high 9–12), raw with the"
+number of studies. A study with any U is excluded from this section and counted.
+""
+"## 7. Deployment readiness (T, A)"
+""
+Applicability agreement as in section 4. Score agreement on items where both raters gave a numeric
+"T or A, raw only, with the number of items; the number is expected to be too small for a"
+chance-corrected statistic.
+""
+## 8. Missing entries
+""
+"A blank cell in R2's returned file is queried once. If it is still blank it is treated as missing,"
+excluded from all statistics and counted.
+""
+## 9. Traceability of zeros
+""
+"R2 records, for every 0 and every U, which parts of the report were checked. R1's zeros were"
+"recorded without that trace. Before R2's file is opened, R1 adds the same trace to each of its zeros"
+"without changing any score. This is a retrospective re-check of the reports, carried out after the"
+"original scoring, and it is dated and described as such; it is not evidence of what was checked at"
+"the time. The R1 score columns are hashed before and after, and the two hashes must be identical."
+"If this is not done, the asymmetry is reported."
+""
+## 10. Consensus
+""
+"After the agreement statistics are fixed, each disagreement is resolved and recorded with both"
+"entries, the adopted score, the rule applied and the evidence. The rules are those of the earlier"
+"version: the wording of the anchor prevails, and where both scores remain defensible the lower is"
+"assigned. Where one rater gave U and the other a numeric score, the numeric score may be adopted"
+only if its cited passage is in the report both raters had. The consensus scores are what the
+paper's audit tables print.
+""
+## 11. Disclosure
+""
+The version-2 instructions said that some studies had been wrongly excluded on the eligibility
+"criterion. The point was raised before rating and the sentence was removed in version 3, but the"
+"version-2 workbook was among the drafting tool's inputs, so the draft was produced with that"
+"sentence available. This is reported alongside the eligibility results, together with the fact that"
+R2 was drafted by an AI tool and verified by E.K.

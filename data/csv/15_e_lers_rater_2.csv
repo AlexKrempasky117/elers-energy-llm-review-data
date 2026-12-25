@@ -1,0 +1,187 @@
+﻿"Second rating, of record (SHA-256 a45cb896...d030). Drafted by an AI tool (OpenAI Codex) from the rater package alone, which held the rubric, the scoring rules and the complete reports and no first-rater score; reviewed by the second author (E.K.) against the complete report of every study scored, with four score changes in S04, S12 and S17. Entries: 0/1/2, U (cannot be assessed from the report), n/a (T and A only). Evidence is quoted for every 1 and 2; the sections checked are recorded for every 0 and U. Page and line references point to the text extracted from the package PDFs.",,,,,,,
+,,,,,,,
+ID,Record,Key,Dim,Score,Cited evidence,Sections checked,Note
+S01,G126,marchesi2025,B,2,§2.4: „JSU-DNN predictions“,,
+S01,G126,marchesi2025,S,2,"§2.5, obr. 6–10: „Diebold–Mariano (DM) test“",,
+S01,G126,marchesi2025,M,0,,"§2.2–2.5, §3, obr. 6–10, príloha A","Pri porovnaniach som nenašiel korekciu rodiny testov, MCS ani diskusiu viacnásobnosti."
+S01,G126,marchesi2025,L,1,§2.2–2.4: „no electricity price data were included during pretraining“,,Vylúčenie cien je tvrdenie o zložení LOTSA. Chýba samostatný audit prekryvu alebo úplne potréningové okno.
+S01,G126,marchesi2025,W,2,§2.4: „models are retrained on a weekly basis“,,
+S01,G126,marchesi2025,R,1,"§1, príloha A a Data Availability: „full experimental framework in a public repository“",,Verejný kód aj dáta. Kotva 2 vyžaduje doložené fixné seedy aj verziované prostredie.
+S01,G126,marchesi2025,T,n/a,"§2.3–2.5, obr. 6–10, príloha A",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S01,G126,marchesi2025,A,n/a,"§2.3–2.5, obr. 6–10, príloha A",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S02,G162,ali2026,B,,,,"Vyradené pri oprávnenosti. Retrospektívna diagnostika a hodnotenie kvality vysvetlení. Komparátor existuje, ale pre inú úlohu."
+S02,G162,ali2026,S,,,,"Vyradené pri oprávnenosti. Retrospektívna diagnostika a hodnotenie kvality vysvetlení. Komparátor existuje, ale pre inú úlohu."
+S02,G162,ali2026,M,,,,"Vyradené pri oprávnenosti. Retrospektívna diagnostika a hodnotenie kvality vysvetlení. Komparátor existuje, ale pre inú úlohu."
+S02,G162,ali2026,L,,,,"Vyradené pri oprávnenosti. Retrospektívna diagnostika a hodnotenie kvality vysvetlení. Komparátor existuje, ale pre inú úlohu."
+S02,G162,ali2026,W,,,,"Vyradené pri oprávnenosti. Retrospektívna diagnostika a hodnotenie kvality vysvetlení. Komparátor existuje, ale pre inú úlohu."
+S02,G162,ali2026,R,,,,"Vyradené pri oprávnenosti. Retrospektívna diagnostika a hodnotenie kvality vysvetlení. Komparátor existuje, ale pre inú úlohu."
+S02,G162,ali2026,T,,,,"Vyradené pri oprávnenosti. Retrospektívna diagnostika a hodnotenie kvality vysvetlení. Komparátor existuje, ale pre inú úlohu."
+S02,G162,ali2026,A,,,,"Vyradené pri oprávnenosti. Retrospektívna diagnostika a hodnotenie kvality vysvetlení. Komparátor existuje, ale pre inú úlohu."
+S03,G014,hornek2025benchmark,B,1,"PDF s. 5, extrahovaný text r. 306: „ElasticNet model. For Germany, we“",,
+S03,G014,hornek2025benchmark,S,2,"PDF s. 5, extrahovaný text r. 301: „DM test results for Germany, the largest European power market by traded volume. Due to“",,
+S03,G014,hornek2025benchmark,M,0,,"§II.A–C, §III.A–B, §IV.B, príloha s p-maticami","Pri porovnaniach som nenašiel korekciu rodiny testov, MCS ani diskusiu viacnásobnosti."
+S03,G014,hornek2025benchmark,L,1,"PDF s. 1, extrahovaný text r. 46: „trained on the LOTSA dataset, containing more than 27 billion observations, to train its“",,
+S03,G014,hornek2025benchmark,W,2,"PDF s. 2, extrahovaný text r. 104: „we retrain them daily using updated historical price data“",,Denný refit štatistických a ML modelov. TSFM postupujú po dňoch bez požiadavky na nové učenie.
+S03,G014,hornek2025benchmark,R,1,"PDF s. 4, extrahovaný text r. 216: „publiclyavailableDAAmarketdatafrommultipleEuropeancountries,includingGermany,France,theNetherlands,“",,Verejné trhové pozorovania bez doloženého kompletného reprodukčného balíka.
+S03,G014,hornek2025benchmark,T,n/a,"§II–IV, tab. I a III, obr. 1 a príloha",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S03,G014,hornek2025benchmark,A,n/a,"§II–IV, tab. I a III, obr. 1 a príloha",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S04,G161,menendezmedina2024,B,1,"§3, tab. 1–4: „VADER (lexicon) and BERT (deep learning transformer)“",,
+S04,G161,menendezmedina2024,S,0,,"§2 Materials and Methods, §3 Results, tab. 1–4, Data Availability",V metodike a tabulkách porovnaní som nenašiel reportovaný inferenčný test predikcie alebo obchodného výsledku.
+S04,G161,menendezmedina2024,M,0,,"§2 Materials and Methods, §3 Results, tab. 1–4, Data Availability","Pri porovnaniach som nenašiel korekciu rodiny testov, MCS ani diskusiu viacnásobnosti."
+S04,G161,menendezmedina2024,L,1,§4 Discussion: „we checked it using news data from 2022“,,Autori uvádzajú hranicu tréningu GPT v septembri 2021 a samostatnú kontrolu na správach z roku 2022. Hlavné vyhodnotenie zahŕňa aj staršie dáta.
+S04,G161,menendezmedina2024,W,0,,"§2, obr. 5 a kroky fine-tuningu; §3.1–3.2, tab. 1–4; §4 Discussion (kontrola na správach z roku 2022).",Jedno rozdelenie na tréning a test. Kontrola podvýberu z roku 2022 nedokladá opakovaný tréning ani posúvanie validačného okna.
+S04,G161,menendezmedina2024,R,1,Data Availability Statement: „The original code and the dataset supporting reported results are openly available“,,Kód aj dáta sú verejné. Fixné seedy a verziované prostredie potrebné pre 2 nie sú doložené.
+S04,G161,menendezmedina2024,T,n/a,"§2–3, tab. 1–4",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S04,G161,menendezmedina2024,A,n/a,"§2–3, tab. 1–4",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S05,G091,chen2026,B,1,extrahovaný text r. 671: „Recurrent neural network baseline that captures temporal dependencies within the input window. The model follows“,,
+S05,G091,chen2026,S,0,,"§3 časové zarovnanie, §5.1–5.4, tab. 1–6",V metodike a tabulkách porovnaní som nenašiel reportovaný inferenčný test predikcie alebo obchodného výsledku.
+S05,G091,chen2026,M,0,,"§3 časové zarovnanie, §5.1–5.4, tab. 1–6","Pri porovnaniach som nenašiel korekciu rodiny testov, MCS ani diskusiu viacnásobnosti."
+S05,G091,chen2026,L,0,,"§3 časové zarovnanie, §5.1–5.4, tab. 1–6","Autori časovo ohraničili vstupy, ale neauditovali pretréning Qwen a externého LLM voči testovacím príkladom."
+S05,G091,chen2026,W,0,,"§3 časové zarovnanie, §5.1–5.4, tab. 1–6",Nenašiel som doložený opakovaný časový holdout ani priebežné posúvanie validačného originu.
+S05,G091,chen2026,R,1,extrahovaný text r. 556: „sourced from the Australian National Electricity Market“,,"Identifikovateľný verejný cenový zdroj. Úplný balík spracovaného textu, kódu a prostredia nedoložený."
+S05,G091,chen2026,T,n/a,"§5.1–5.4, tab. 2–6",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S05,G091,chen2026,A,n/a,"§5.1–5.4, tab. 2–6",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S06,G090,huang2026,B,2,"extrahovaný text r. 1044: „transformer-based method Autoformer [43], the trend decomposition-based method DLinear [44], and the recent large language“",,
+S06,G090,huang2026,S,0,,"§4.1–4.4, tab. 2–6, záver, Data availability",V metodike a tabulkách porovnaní som nenašiel reportovaný inferenčný test predikcie alebo obchodného výsledku.
+S06,G090,huang2026,M,0,,"§4.1–4.4, tab. 2–6, záver, Data availability","Pri porovnaniach som nenašiel korekciu rodiny testov, MCS ani diskusiu viacnásobnosti."
+S06,G090,huang2026,L,0,,"§4.1–4.4, tab. 2–6, záver, Data availability","Nenašiel som časovú hranicu alebo korpus, ktorý by vyriešil riziko kontaminácie testu pre použitý predtrénovaný model."
+S06,G090,huang2026,W,0,,"§4.1–4.4, tab. 2–6, záver, Data availability",Prípadové okná a viac horizontov nedokladajú preškoľovanie ani posúvanie tréningového okna.
+S06,G090,huang2026,R,1,extrahovaný text r. 1273: „Data will be made available on request.“,,
+S06,G090,huang2026,T,n/a,"§4.1–4.4, tab. 2 a 5–6",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S06,G090,huang2026,A,n/a,"§4.1–4.4, tab. 2 a 5–6",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S07,G001,lu2024,B,1,"PDF s. 9, extrahovaný text r. 736: „GRU and CTSGAN models. The two-agent assisted CTSGAN model“",,
+S07,G001,lu2024,S,0,,"§II fine-tuning, §III sentiment, §V.A–E, tab. I–IV, záver",V metodike a tabulkách porovnaní som nenašiel reportovaný inferenčný test predikcie alebo obchodného výsledku.
+S07,G001,lu2024,M,0,,"§II fine-tuning, §III sentiment, §V.A–E, tab. I–IV, záver","Pri porovnaniach som nenašiel korekciu rodiny testov, MCS ani diskusiu viacnásobnosti."
+S07,G001,lu2024,L,0,,"§II fine-tuning, §III sentiment, §V.A–E, tab. I–IV, záver","Nenašiel som časovú hranicu alebo korpus, ktorý by vyriešil riziko kontaminácie testu pre použitý predtrénovaný model."
+S07,G001,lu2024,W,0,,"§II fine-tuning, §III sentiment, §V.A–E, tab. I–IV, záver",V §V.E sa na porovnanie použil fixný tréning október 2021 až apríl 2024 a test v máji 2024.
+S07,G001,lu2024,R,1,"PDF s. 7, extrahovaný text r. 560: „downloaded from Australian Energy Market Operator“",,
+S07,G001,lu2024,T,n/a,"§V, tab. II–IV",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S07,G001,lu2024,A,n/a,"§V, tab. II–IV",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S08,G100,fang2023,B,1,"extrahovaný text r. 665: „SVR, RF, LSTM, GRU, and BiGRU“",,
+S08,G100,fang2023,S,2,extrahovaný text r. 665: „for all individual sub-periods and the overall testing period“,,
+S08,G100,fang2023,M,0,,"§4.1–4.6, obr. 3, tab. 5–7, Data availability","Pri porovnaniach som nenašiel korekciu rodiny testov, MCS ani diskusiu viacnásobnosti."
+S08,G100,fang2023,L,1,extrahovaný text r. 113: „The pre-training procedure is used to create FinBERT based on a purely financial corpus“,,Opísaný finančný pretréningový korpus FinBERT. Prekryv s použitými správami nebol empiricky vylúčený.
+S08,G100,fang2023,W,1,extrahovaný text r. 459: „a rolling window of size 110 days is employed“,,Šesť 110-dňových okien a jednodňové predikcie. Postupný refit celej pipeline od rozkladu až po predikciu nie je doložený.
+S08,G100,fang2023,R,1,extrahovaný text r. 832: „Data will be made available on request.“,,
+S08,G100,fang2023,T,1,"extrahovaný text r. 739: „three one-way transaction costs: 0 basis points (0 bps) (i.e., no transaction costs), 3.3 bps“",,"Citlivosť na pevné sadzby 0, 3,3 a 5 bps. Realizovaný slippage nie je doložený."
+S08,G100,fang2023,A,0,,"§4.1–4.6, obr. 3, tab. 5–7, Data availability",Pri opise inferencie a stratégie som nenašiel regulačný audit ani doložené deterministické logovanie rozhodnutí.
+S09,G118,kaplan2023,B,,,,Vyradené pri oprávnenosti. DTW porovnáva súbežné kumulatívne sentimentové skóre s cenou. V tab. 4 chýba preukázaná predikcia na definovaný budúci horizont alebo vyhodnotená obchodná stratégia.
+S09,G118,kaplan2023,S,,,,Vyradené pri oprávnenosti. DTW porovnáva súbežné kumulatívne sentimentové skóre s cenou. V tab. 4 chýba preukázaná predikcia na definovaný budúci horizont alebo vyhodnotená obchodná stratégia.
+S09,G118,kaplan2023,M,,,,Vyradené pri oprávnenosti. DTW porovnáva súbežné kumulatívne sentimentové skóre s cenou. V tab. 4 chýba preukázaná predikcia na definovaný budúci horizont alebo vyhodnotená obchodná stratégia.
+S09,G118,kaplan2023,L,,,,Vyradené pri oprávnenosti. DTW porovnáva súbežné kumulatívne sentimentové skóre s cenou. V tab. 4 chýba preukázaná predikcia na definovaný budúci horizont alebo vyhodnotená obchodná stratégia.
+S09,G118,kaplan2023,W,,,,Vyradené pri oprávnenosti. DTW porovnáva súbežné kumulatívne sentimentové skóre s cenou. V tab. 4 chýba preukázaná predikcia na definovaný budúci horizont alebo vyhodnotená obchodná stratégia.
+S09,G118,kaplan2023,R,,,,Vyradené pri oprávnenosti. DTW porovnáva súbežné kumulatívne sentimentové skóre s cenou. V tab. 4 chýba preukázaná predikcia na definovaný budúci horizont alebo vyhodnotená obchodná stratégia.
+S09,G118,kaplan2023,T,,,,Vyradené pri oprávnenosti. DTW porovnáva súbežné kumulatívne sentimentové skóre s cenou. V tab. 4 chýba preukázaná predikcia na definovaný budúci horizont alebo vyhodnotená obchodná stratégia.
+S09,G118,kaplan2023,A,,,,Vyradené pri oprávnenosti. DTW porovnáva súbežné kumulatívne sentimentové skóre s cenou. V tab. 4 chýba preukázaná predikcia na definovaný budúci horizont alebo vyhodnotená obchodná stratégia.
+S10,G227,kaplan2023crudebert,B,1,"PDF s. 8, extrahovaný text r. 668: „sentimentclassifiers(FinBERT,CrudeBERT,and“",,
+S10,G227,kaplan2023crudebert,S,0,,"§3 strieborný dataset a fine-tuning, §4 Evaluation, tab. 3, záver",Pearsonov chí-kvadrátový test beriem ako čiastočný formálny test. Nejde o McNemarov párový test úplnej zostavy.
+S10,G227,kaplan2023crudebert,M,0,,"§3 strieborný dataset a fine-tuning, §4 Evaluation, tab. 3, záver","Pri porovnaniach som nenašiel korekciu rodiny testov, MCS ani diskusiu viacnásobnosti."
+S10,G227,kaplan2023crudebert,L,0,,"§3 strieborný dataset a fine-tuning, §4 Evaluation, tab. 3, záver","Delenie silver datasetu nepreukazuje, že sa celý trhový test 2012–2021 neprekrýva s dátami použitými na adaptáciu."
+S10,G227,kaplan2023crudebert,W,0,,"§3 strieborný dataset a fine-tuning, §4 Evaluation, tab. 3, záver",Nenašiel som doložený opakovaný časový holdout ani priebežné posúvanie validačného originu.
+S10,G227,kaplan2023crudebert,R,1,"PDF s. 1, extrahovaný text r. 60: „publiclyavailableCrudeBERTsentiment“",,
+S10,G227,kaplan2023crudebert,T,n/a,"§4 Evaluation, tab. 3",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S10,G227,kaplan2023crudebert,A,n/a,"§4 Evaluation, tab. 3",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S11,G092,cui2025,B,1,"PDF s. 19, extrahovaný text r. 1748: „various combinations and sentiment/disagreement“",,
+S11,G092,cui2025,S,1,"PDF s. 21, extrahovaný text r. 1934: „as confirmed by paired t-tests, with non-overlapping confidence superior performance across key metrics, with the“",,Párové t-testy pre výnosy. Rozsah a typ analýzy nedosahuje plný testovací protokol kotvy 2.
+S11,G092,cui2025,M,0,,"§3 model a reward, §4.1–4.4, tab. 6–7, Data availability","Pri porovnaniach som nenašiel korekciu rodiny testov, MCS ani diskusiu viacnásobnosti."
+S11,G092,cui2025,L,0,,"§3 model a reward, §4.1–4.4, tab. 6–7, Data availability","Nenašiel som časovú hranicu alebo korpus, ktorý by vyriešil riziko kontaminácie testu pre použitý predtrénovaný model."
+S11,G092,cui2025,W,1,"PDF s. 21, extrahovaný text r. 1937: „we employed bootstrapping and rolling-window analyses“",,Reportuje rolling-window robustnosť. Plný chronologický refit pri každom origine nedoložený.
+S11,G092,cui2025,R,1,"PDF s. 22, extrahovaný text r. 2184: „Data will be made available on request.“",,
+S11,G092,cui2025,T,1,"PDF s. 15, extrahovaný text r. 1266: „incurred defined as  =0.005×, where  is the monetary value of“",,"Konštantná sadzba 0,5 % obchodovanej hodnoty."
+S11,G092,cui2025,A,0,,"§3 model a reward, §4.1–4.4, tab. 6–7, Data availability",Pri opise inferencie a stratégie som nenašiel regulačný audit ani doložené deterministické logovanie rozhodnutí.
+S12,G250,guan2022,B,1,Tab. 2: „TCN_PRICE“,,
+S12,G250,guan2022,S,0,,"Metodika a Results, tab. 2–3, Data Availability, Appendix A",V metodike a tabulkách porovnaní som nenašiel reportovaný inferenčný test predikcie alebo obchodného výsledku.
+S12,G250,guan2022,M,0,,"Metodika a Results, tab. 2–3, Data Availability, Appendix A","Pri porovnaniach som nenašiel korekciu rodiny testov, MCS ani diskusiu viacnásobnosti."
+S12,G250,guan2022,L,0,,"Metodika a Results, tab. 2–3, Data Availability, Appendix A","Nenašiel som časovú hranicu alebo korpus, ktorý by vyriešil riziko kontaminácie testu pre použitý predtrénovaný model."
+S12,G250,guan2022,W,0,,"§4 Results, obr. 5, tab. 2, s. 9–10.",Jedna tréningová množina (1 469 prípadov) a jedna validačná množina (490 prípadov). Obr. 5 sleduje epochy tréningu. Walk-forward validácia nie je doložená.
+S12,G250,guan2022,R,1,Data Availability Statement: „The data are from the henry hub and worldoil websites.“,,
+S12,G250,guan2022,T,n/a,"Results, tab. 2–3",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S12,G250,guan2022,A,n/a,"Results, tab. 2–3",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S13,G101,li2024,B,1,"extrahovaný text r. 1295: „ARIMAX, BPNN, LSTM, DT and RF“",,
+S13,G101,li2024,S,1,extrahovaný text r. 1570: „Results of the DM test between different learning paradigms“,,"DM v tab. 4 pokrýva vybrané páry hypotéz, nie všetky páry z porovnávaných variantov."
+S13,G101,li2024,M,0,,"§2 Dataset a benchmarky, §3.3, tab. 2 a 4, Data availability","Pri porovnaniach som nenašiel korekciu rodiny testov, MCS ani diskusiu viacnásobnosti."
+S13,G101,li2024,L,0,,"§2 Dataset a benchmarky, §3.3, tab. 2 a 4, Data availability","Opis rozkladu série a malého testu nepreukazuje, že dekompozícia a BERT spracovanie sú časovo izolované."
+S13,G101,li2024,W,0,,"§2 Dataset a benchmarky, §3.3, tab. 2 a 4, Data availability",Nenašiel som doložený opakovaný časový holdout ani priebežné posúvanie validačného originu.
+S13,G101,li2024,R,1,extrahovaný text r. 1605: „Data will be made available on request.“,,
+S13,G101,li2024,T,n/a,"§2 (Model specification), §3.3, tab. výsledkov DM",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S13,G101,li2024,A,n/a,"§2 (Model specification), §3.3, tab. výsledkov DM",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S14,G275,krempasky2026,B,0,,"§3–4.3, tab. 4, Limitations, Data Availability, príloha",V porovnaní som nenašiel doménovo primeranú neurónovú ani SOTA referenciu.
+S14,G275,krempasky2026,S,0,,"§3–4.3, tab. 4, Limitations, Data Availability, príloha",V metodike a tabulkách porovnaní som nenašiel reportovaný inferenčný test predikcie alebo obchodného výsledku.
+S14,G275,krempasky2026,M,0,,"§3–4.3, tab. 4, Limitations, Data Availability, príloha","Pri porovnaniach som nenašiel korekciu rodiny testov, MCS ani diskusiu viacnásobnosti."
+S14,G275,krempasky2026,L,0,,"§3–4.3, tab. 4, Limitations, Data Availability, príloha","Nenašiel som časovú hranicu alebo korpus, ktorý by vyriešil riziko kontaminácie testu pre použitý predtrénovaný model."
+S14,G275,krempasky2026,W,1,§4.3: „followed by auxiliary representative cases covering different seasons and conditions“,,Jeden plný benchmarkový deň a doplnkové prípady. Len obmedzený opakovaný holdout.
+S14,G275,krempasky2026,R,1,"Data Availability Statement, Appendix: „prompts, manual reference labels, LLM outputs, and supporting evaluation scripts are publicly available“",,Doplnené verejné podklady a skripty. Inference cez chat bez fixných seedov a verziovaného prostredia.
+S14,G275,krempasky2026,T,n/a,"§4.3.1, tab. 4, obr. 1–2",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S14,G275,krempasky2026,A,n/a,"§4.3.1, tab. 4, obr. 1–2",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S15,G120,jiang2026,B,1,"extrahovaný text r. 304: „stochastic models, traditional ML models, DL models, and hybrid models“",,
+S15,G120,jiang2026,S,0,,"§3.3–3.7, tab. 7 a 9, príloha A, Data availability",V metodike a tabulkách porovnaní som nenašiel reportovaný inferenčný test predikcie alebo obchodného výsledku.
+S15,G120,jiang2026,M,0,,"§3.3–3.7, tab. 7 a 9, príloha A, Data availability","Pri porovnaniach som nenašiel korekciu rodiny testov, MCS ani diskusiu viacnásobnosti."
+S15,G120,jiang2026,L,1,extrahovaný text r. 299: „trained on 100+ billion data points“,,Opísané pretréningové korpusy. Úplný audit prekryvu pre všetky TSFM chýba.
+S15,G120,jiang2026,W,0,,"§3.3–3.7, tab. 7 a 9, príloha A, Data availability",Nenašiel som doložený opakovaný časový holdout ani priebežné posúvanie validačného originu.
+S15,G120,jiang2026,R,1,extrahovaný text r. 916: „Data will be made available on request.“,,
+S15,G120,jiang2026,T,n/a,"§3.3.2, §3.7, tab. 7 a 9",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S15,G120,jiang2026,A,n/a,"§3.3.2, §3.7, tab. 7 a 9",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S16,G274,zhou2025,B,1,extrahovaný text r. 1316: „conventional machine learning and deep learning models as baselines“,,
+S16,G274,zhou2025,S,0,,"§2 predtrénované modely, §3.2–3.3, §4.1–4.3, tab. 7–12",V metodike a tabulkách porovnaní som nenašiel reportovaný inferenčný test predikcie alebo obchodného výsledku.
+S16,G274,zhou2025,M,0,,"§2 predtrénované modely, §3.2–3.3, §4.1–4.3, tab. 7–12","Pri porovnaniach som nenašiel korekciu rodiny testov, MCS ani diskusiu viacnásobnosti."
+S16,G274,zhou2025,L,0,,"§2 predtrénované modely, §3.2–3.3, §4.1–4.3, tab. 7–12","Nenašiel som časovú hranicu alebo korpus, ktorý by vyriešil riziko kontaminácie testu pre použitý predtrénovaný model."
+S16,G274,zhou2025,W,0,,"§2 predtrénované modely, §3.2–3.3, §4.1–4.3, tab. 7–12",Nenašiel som doložený opakovaný časový holdout ani priebežné posúvanie validačného originu.
+S16,G274,zhou2025,R,1,extrahovaný text r. 1569: „Data will be made available on request.“,,
+S16,G274,zhou2025,T,n/a,"§4.1–4.3, tab. 7–12",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S16,G274,zhou2025,A,n/a,"§4.1–4.3, tab. 7–12",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S17,G011,xiyuan2026,B,1,"PDF s. 9, extrahovaný text r. 864: „learning algorithm [36], which serves as a fundamental base‐“",,
+S17,G011,xiyuan2026,S,0,,"§IV model obchodovania a clearing, §V.A–C, záver",V metodike a tabulkách porovnaní som nenašiel reportovaný inferenčný test predikcie alebo obchodného výsledku.
+S17,G011,xiyuan2026,M,0,,"§IV model obchodovania a clearing, §V.A–C, záver","Pri porovnaniach som nenašiel korekciu rodiny testov, MCS ani diskusiu viacnásobnosti."
+S17,G011,xiyuan2026,L,U,,"§IV model obchodovania a clearing, §V.A–C, záver","Syntetický trh obmedzuje riziko memorovania pozorovaní, no report neumožňuje overiť nezávislosť scenárov od kalibrácie a vývoja."
+S17,G011,xiyuan2026,W,0,,"§V.A.3, s. 1472; §V.B, s. 1473.",Porovnanie sumarizuje jeden simulovaný rok s 12 mesačnými kolami. Tisíc kôl Q-learningu patrí do tréningu komparátora. Posúvané validačné okná nie sú doložené.
+S17,G011,xiyuan2026,R,0,,"§IV model obchodovania a clearing, §V.A–C, záver",Nenašiel som verejný balík kódu alebo rekonštruovateľný experimentálny dataset ani ponuku sprístupnenia na požiadanie.
+S17,G011,xiyuan2026,T,0,,"§IV model obchodovania a clearing, §V.A–C, záver",Pri výsledkoch som nenašiel explicitne vyčíslený náklad vykonania obchodov ani slippage.
+S17,G011,xiyuan2026,A,0,,"§IV model obchodovania a clearing, §V.A–C, záver",Pri opise inferencie a stratégie som nenašiel regulačný audit ani doložené deterministické logovanie rozhodnutí.
+S18,G085,chen2026a,B,1,"PDF s. 7, extrahovaný text r. 527: „all modalities, including baselines and fusion strategies“",,
+S18,G085,chen2026a,S,0,,"§3.2–3.3, §4.1–4.3, tab. 2–4, prílohy, Data availability",V metodike a tabulkách porovnaní som nenašiel reportovaný inferenčný test predikcie alebo obchodného výsledku.
+S18,G085,chen2026a,M,0,,"§3.2–3.3, §4.1–4.3, tab. 2–4, prílohy, Data availability","Pri porovnaniach som nenašiel korekciu rodiny testov, MCS ani diskusiu viacnásobnosti."
+S18,G085,chen2026a,L,0,,"§3.2–3.3, §4.1–4.3, tab. 2–4, prílohy, Data availability",§3.2 výslovne uvádza Grangerov screening na kompletnom súbore 2015–2019 pred foldmi. Diskusia rizika nemení použitý výber premenných.
+S18,G085,chen2026a,W,1,"PDF s. 5, extrahovaný text r. 334: „Models are evaluated with expanding-“",,"Expanding-window foldy s oddelením 70/15/15. Obmedzená séria foldov, nie preukázaný refit pri každom origine."
+S18,G085,chen2026a,R,1,"PDF s. 10, extrahovaný text r. 762: „Data will be made available on request.“",,
+S18,G085,chen2026a,T,n/a,"§3.2, §4.1–4.3, tab. 2–4 a prílohy",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S18,G085,chen2026a,A,n/a,"§3.2, §4.1–4.3, tab. 2–4 a prílohy",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S19,G094,wang2026,B,0,,"§3 model a adaptácia hedgingu, §4 prípad CV, obr. 3–6, Data availability",V porovnaní som nenašiel doménovo primeranú neurónovú ani SOTA referenciu.
+S19,G094,wang2026,S,0,,"§3 model a adaptácia hedgingu, §4 prípad CV, obr. 3–6, Data availability",V metodike a tabulkách porovnaní som nenašiel reportovaný inferenčný test predikcie alebo obchodného výsledku.
+S19,G094,wang2026,M,0,,"§3 model a adaptácia hedgingu, §4 prípad CV, obr. 3–6, Data availability","Pri porovnaniach som nenašiel korekciu rodiny testov, MCS ani diskusiu viacnásobnosti."
+S19,G094,wang2026,L,0,,"§3 model a adaptácia hedgingu, §4 prípad CV, obr. 3–6, Data availability","Nenašiel som časovú hranicu alebo korpus, ktorý by vyriešil riziko kontaminácie testu pre použitý predtrénovaný model."
+S19,G094,wang2026,W,1,"PDF s. 10, extrahovaný text r. 791: „rolling predictions show convergence of the power supply–demand gap priorities: risk management effectiveness (risk coverage“",,Postupné predikcie v jednej udalosti. Bez doloženého plného preškoľovania alebo súvislého sledu nezávislých originov.
+S19,G094,wang2026,R,1,"PDF s. 12, extrahovaný text r. 974: „datasets and code are available from the corresponding author“",,
+S19,G094,wang2026,T,1,"PDF s. 5, extrahovaný text r. 501: „commission fees; Spreadbid-ask is bid-ask weight of the corresponding instrument is appropriately increased;“",,"Model zahŕňa províziu, bid–ask spread a market impact. Trhové kalibrovanie realizovaného slippage nie je doložené."
+S19,G094,wang2026,A,0,,"§3 model a adaptácia hedgingu, §4 prípad CV, obr. 3–6, Data availability",Pri opise inferencie a stratégie som nenašiel regulačný audit ani doložené deterministické logovanie rozhodnutí.
+S20,G099,xu2024,B,2,"PDF s. 9, extrahovaný text r. 945: „wealsomakeout-of-sampleforecastsbasedoneach“",,
+S20,G099,xu2024,S,2,"PDF s. 9, extrahovaný text r. 980: „wegroupalleightmodelstogether“",,Formálny skupinový test predikčnej výkonnosti MCS zahŕňa celú osmičku. Pri výnosoch sa použil aj Clark–West.
+S20,G099,xu2024,M,2,"PDF s. 9, extrahovaný text r. 949: „model confidence set (MCS) test proposed in Hansen et al.“",,
+S20,G099,xu2024,L,1,"PDF s. 7, extrahovaný text r. 595: „ChineseWikipediacorpus,with4cloud“",,Explicitný korpus základného čínskeho BERT. Úplná kontrola prekryvu vrátane doladenia nedoložená.
+S20,G099,xu2024,W,2,"PDF s. 9, extrahovaný text r. 989: „continuallyincorporatingnew“",,
+S20,G099,xu2024,R,1,"PDF s. 20, extrahovaný text r. 2294: „availablefromtheauthorsuponreasonablerequest. forecastingbasedonmachinelearningapproach.J.Futur.Mark.42(10),“",,
+S20,G099,xu2024,T,0,,"§3.1–3.2, §4.2–4.3, tab. 4–6, §6, poznámka o dostupnosti údajov","Výnos a CER hodnotia alokáciu. Poplatok v CER predstavuje ochotu platiť za model, nie náklad na vykonanie pokynov."
+S20,G099,xu2024,A,0,,"§3.1–3.2, §4.2–4.3, tab. 4–6, §6, poznámka o dostupnosti údajov",Pri opise inferencie a stratégie som nenašiel regulačný audit ani doložené deterministické logovanie rozhodnutí.
+S22,G241,huang2025a,B,1,"PDF s. 9, extrahovaný text r. 655: „Informer(TransformerArchitecture)“",,"Informer, NGBoost a CNN–LSTM sú relevantné, ale report nedokladá doménový SOTA podľa kotvy 2."
+S22,G241,huang2025a,S,1,"PDF s. 14, extrahovaný text r. 999: „pairedDiebold–Mariano(DM)testwasusedtocompareabsoluteforecasterrorsateach“",,
+S22,G241,huang2025a,M,0,,"§2.3–2.6, §3.2–3.4, §4, Data Availability Statement","Pri porovnaniach som nenašiel korekciu rodiny testov, MCS ani diskusiu viacnásobnosti."
+S22,G241,huang2025a,L,0,,"§2.3–2.6, §3.2–3.4, §4, Data Availability Statement","Nenašiel som časovú hranicu alebo korpus, ktorý by vyriešil riziko kontaminácie testu pre použitý predtrénovaný model."
+S22,G241,huang2025a,W,1,"PDF s. 7, extrahovaný text r. 483: „ForeachtargetdayD,weappliedthefollowingschedule:“",,"Explicitný train/calibration/test protokol pre každý z vybraných dní, nie súvislý plný rolling-origin benchmark."
+S22,G241,huang2025a,R,0,,"§2.3–2.6, §3.2–3.4, §4, Data Availability Statement",Nenašiel som verejný balík kódu alebo rekonštruovateľný experimentálny dataset ani ponuku sprístupnenia na požiadanie.
+S22,G241,huang2025a,T,n/a,"§2.5, §3.2–3.4, §4",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S22,G241,huang2025a,A,n/a,"§2.5, §3.2–3.4, §4",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S23,G006,bui2026,B,2,"PDF s. 4, extrahovaný text r. 274: „LEAR and DNN) were we able to achieve negligibly lower“",,
+S23,G006,bui2026,S,1,"PDF s. 4, extrahovaný text r. 276: „conducting the Diebold-Mariano test“",,
+S23,G006,bui2026,M,0,,"§III–IV (framework, case study setup, výsledky), tab. I–III, záver","Pri porovnaniach som nenašiel korekciu rodiny testov, MCS ani diskusiu viacnásobnosti."
+S23,G006,bui2026,L,2,"PDF s. 3, extrahovaný text r. 236: „cross-checkedwiththelistofdisclosedpretraineddatasetsthat“",,Autori porovnali testované rady s deklarovanými pretréningovými datasetmi. Záver platí pre zverejnené korpusy.
+S23,G006,bui2026,W,2,"PDF s. 3, extrahovaný text r. 224: „the one-year calibration window is rolled“",,
+S23,G006,bui2026,R,0,,"§III–IV (framework, case study setup, výsledky), tab. I–III, záver",Nenašiel som verejný balík kódu alebo rekonštruovateľný experimentálny dataset ani ponuku sprístupnenia na požiadanie.
+S23,G006,bui2026,T,n/a,"§IV.A–B, tab. II–III",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S23,G006,bui2026,A,n/a,"§IV.A–B, tab. II–III",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S24,G136,xue2025faep,B,2,"PDF s. 7, extrahovaný text r. 429: „We compare the predictive performance of four models“",,
+S24,G136,xue2025faep,S,2,"PDF s. 9, extrahovaný text r. 540: „sided Diebold-Mariano (DM) test [6], as shown in Fig. 3, which presents the DM“",,
+S24,G136,xue2025faep,M,0,,"§3 architektúra a RAG, §4.1–4.3, obr. 2–3, záver","Pri porovnaniach som nenašiel korekciu rodiny testov, MCS ani diskusiu viacnásobnosti."
+S24,G136,xue2025faep,L,0,,"§3 architektúra a RAG, §4.1–4.3, obr. 2–3, záver","Nenašiel som časovú hranicu alebo korpus, ktorý by vyriešil riziko kontaminácie testu pre použitý predtrénovaný model."
+S24,G136,xue2025faep,W,0,,"§3 architektúra a RAG, §4.1–4.3, obr. 2–3, záver",Nenašiel som doložený opakovaný časový holdout ani priebežné posúvanie validačného originu.
+S24,G136,xue2025faep,R,1,"PDF s. 7, extrahovaný text r. 387: „accessibleonAEMO’swebsite∗.Thedataset“",,"Identifikovaný verejný cenový zdroj, bez úplného kódu, RAG vstupov a prostredia."
+S24,G136,xue2025faep,T,n/a,"§4.1–4.3, obr. 3",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.
+S24,G136,xue2025faep,A,n/a,"§4.1–4.3, obr. 3",,Report vyhodnocuje predikciu bez kvantitatívne vyhodnotenej obchodnej stratégie.

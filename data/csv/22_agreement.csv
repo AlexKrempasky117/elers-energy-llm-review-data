@@ -1,0 +1,93 @@
+﻿"Agreement between the first-author rating (R1) and the second-author rating (R2), both drafted with AI assistance and verified by the rater, computed exactly as pre-specified in the frozen analysis plan. U and n/a are never converted to numbers. These statistics measure how consistently the rubric is applied by two such ratings; they are not an estimate of agreement between two independent domain experts.",,
+,,
+Statistic,Value,Interval or detail
+Plan,"ANALYSIS_PLAN_frozen_2026-11-22.md, SHA-256 a81fbfff...cb6b4de",
+Script,"scripts/elers_agreement.py, SHA-256 b5353e72...f03a007, hashed before R2 was opened",
+Bootstrap,"2,000 replicates, studies resampled, seed 20261122, percentile intervals",
+Excluded,S02 and S09 (R2 not eligible); S23 and S24 (R1 not verified before R2 was opened),
+,,
+PRIMARY: R1 vs R2,,
+Studies / items with a number from both,19 / 113,
+Exact agreement,0.7168,
+Within one scale point,1,
+"Gwet AC2, quadratic (primary)",0.831,0.77 to 0.885
+"Cohen kappa, quadratic",0.712,0.556 to 0.808
+"Gwet AC1, nominal (continuity only)",0.601,0.48 to 0.716
+"ICC(2,1) absolute, Sigma_R",0.87,studies 18
+Same band,14 of 18,
+Same Sigma_R,4 of 18,
+Item disagreements,32,
+Assessability (R1|R2),"{""numeric|numeric"": 113, ""numeric|U"": 1}",
+  dimension B,"n 19, exact 0.737","kappa_w 0.417, AC2 0.894"
+  dimension S,"n 19, exact 0.842","kappa_w 0.872, AC2 0.915"
+  dimension M,"n 19, exact 0.947","kappa_w 0.881, AC2 0.985"
+  dimension L,"n 18, exact 0.667","kappa_w 0.182, AC2 0.861"
+  dimension W,"n 19, exact 0.789","kappa_w 0.848, AC2 0.87"
+  dimension R,"n 19, exact 0.316","kappa_w 0.139, AC2 0.618"
+  T applicability / exact,"{""both n/a"": 14, ""both scored"": 5, ""mixed"": 0, ""other"": 0}",4 of 5
+  A applicability / exact,"{""both n/a"": 14, ""both scored"": 5, ""mixed"": 0, ""other"": 0}",5 of 5
+"ICC(2,1) study-bootstrap interval (added after the plan, same method as before)",0.87,0.442 to 0.931
+,,
+"SENSITIVITY: R1 with the two working-copy W values (S03 W 0, S09 W 1)",,
+Studies / items with a number from both,19 / 113,
+Exact agreement,0.708,
+Within one scale point,0.9912,
+"Gwet AC2, quadratic (primary)",0.812,0.746 to 0.873
+"Cohen kappa, quadratic",0.671,0.522 to 0.775
+"Gwet AC1, nominal (continuity only)",0.59,0.472 to 0.7
+"ICC(2,1) absolute, Sigma_R",0.843,studies 18
+Same band,14 of 18,
+Same Sigma_R,3 of 18,
+Item disagreements,33,
+Assessability (R1|R2),"{""numeric|numeric"": 113, ""numeric|U"": 1}",
+  dimension B,"n 19, exact 0.737","kappa_w 0.417, AC2 0.894"
+  dimension S,"n 19, exact 0.842","kappa_w 0.872, AC2 0.915"
+  dimension M,"n 19, exact 0.947","kappa_w 0.881, AC2 0.985"
+  dimension L,"n 18, exact 0.667","kappa_w 0.182, AC2 0.861"
+  dimension W,"n 19, exact 0.737","kappa_w 0.678, AC2 0.752"
+  dimension R,"n 19, exact 0.316","kappa_w 0.139, AC2 0.618"
+  T applicability / exact,"{""both n/a"": 14, ""both scored"": 5, ""mixed"": 0, ""other"": 0}",4 of 5
+  A applicability / exact,"{""both n/a"": 14, ""both scored"": 5, ""mixed"": 0, ""other"": 0}",5 of 5
+,,
+"SECONDARY: R1 vs language-model rating, frozen sixteen",,
+Studies / items with a number from both,16 / 96,
+Exact agreement,0.7396,
+Within one scale point,1,
+"Gwet AC2, quadratic (primary)",0.852,0.801 to 0.899
+"Cohen kappa, quadratic",0.721,0.58 to 0.831
+"Gwet AC1, nominal (continuity only)",0.639,0.529 to 0.746
+"ICC(2,1) absolute, Sigma_R",0.901,studies 16
+Same band,14 of 16,
+Same Sigma_R,6 of 16,
+Item disagreements,25,
+Assessability (R1|R2),"{""numeric|numeric"": 96}",
+  dimension B,"n 16, exact 0.812","kappa_w 0.333, AC2 0.936"
+  dimension S,"n 16, exact 0.812","kappa_w 0.848, AC2 0.892"
+  dimension M,"n 16, exact 1.0","kappa_w -, AC2 -"
+  dimension L,"n 16, exact 0.625","kappa_w 0.186, AC2 0.836"
+  dimension W,"n 16, exact 0.875","kappa_w 0.887, AC2 0.951"
+  dimension R,"n 16, exact 0.312","kappa_w 0.29, AC2 0.553"
+  T applicability / exact,"{""both n/a"": 12, ""both scored"": 2, ""mixed"": 2, ""other"": 0}",1 of 2
+  A applicability / exact,"{""both n/a"": 12, ""both scored"": 2, ""mixed"": 2, ""other"": 0}",2 of 2
+,,
+"SECONDARY: R2 vs language-model rating, frozen studies R2 scored",,
+Studies / items with a number from both,14 / 84,
+Exact agreement,0.7976,
+Within one scale point,1,
+"Gwet AC2, quadratic (primary)",0.883,0.836 to 0.93
+"Cohen kappa, quadratic",0.755,0.584 to 0.85
+"Gwet AC1, nominal (continuity only)",0.718,0.616 to 0.822
+"ICC(2,1) absolute, Sigma_R",0.902,studies 14
+Same band,13 of 14,
+Same Sigma_R,6 of 14,
+Item disagreements,17,
+Assessability (R1|R2),"{""numeric|numeric"": 84}",
+  dimension B,"n 14, exact 0.857","kappa_w 0.481, AC2 0.952"
+  dimension S,"n 14, exact 0.929","kappa_w 0.947, AC2 0.96"
+  dimension M,"n 14, exact 1.0","kappa_w -, AC2 -"
+  dimension L,"n 14, exact 0.5","kappa_w -0.043, AC2 0.761"
+  dimension W,"n 14, exact 0.857","kappa_w 0.867, AC2 0.935"
+  dimension R,"n 14, exact 0.643","kappa_w -, AC2 -"
+  T applicability / exact,"{""both n/a"": 10, ""both scored"": 2, ""mixed"": 2, ""other"": 0}",2 of 2
+  A applicability / exact,"{""both n/a"": 10, ""both scored"": 2, ""mixed"": 2, ""other"": 0}",2 of 2
+,,

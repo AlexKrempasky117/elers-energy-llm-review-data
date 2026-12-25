@@ -1,0 +1,66 @@
+﻿One row per study-role-commodity coding instance: 54 for the 51 database-branch studies and 9 for the 9 supplementary-branch studies. A study coded to two roles contributes two rows.,,,,
+,,,,
+Record,Branch,Market,Role,Coding basis
+G001,database,Elec,Trading agent,title/abstract
+G001,database,Elec,Feature extractor,title/abstract
+G002,database,Oil,Feature extractor,title/abstract
+G005,database,Oil,Feature extractor,title/abstract
+G006,database,Elec,Direct forecaster,title/abstract
+G007,database,Elec,Data-pipeline component,title/abstract
+G008,database,Elec,Data-pipeline component,title/abstract
+G010,database,Elec,Direct forecaster,title/abstract
+G011,database,Cross-comm,Simulator/explainer,title/abstract
+G014,database,Elec,Direct forecaster,full text
+G016,database,Oil,Feature extractor,title/abstract
+G020,database,Elec,Trading agent,title/abstract
+G021,database,Elec,Data-pipeline component,title/abstract
+G022,database,Elec,Feature extractor,title/abstract
+G022,database,Elec,Direct forecaster,title/abstract
+G024,database,Elec,Direct forecaster,title/abstract
+G029,database,Oil,Trading agent,title/abstract
+G035,database,Oil,Feature extractor,title/abstract
+G085,database,Oil,Feature extractor,full text
+G086,database,Oil,Feature extractor,title/abstract
+G089,database,Oil,Direct forecaster,title/abstract
+G090,database,Elec,Direct forecaster,full text
+G091,database,Elec,Direct forecaster,full text
+G092,database,Oil,Trading agent,full text
+G092,database,Oil,Feature extractor,full text
+G094,database,Elec,Trading agent,full text
+G099,database,Oil,Feature extractor,full text
+G100,database,Oil,Feature extractor,full text
+G101,database,Oil,Feature extractor,full text
+G103,database,Elec,Feature extractor,full text
+G114,database,Oil,Trading agent,title/abstract
+G117,database,Oil,Feature extractor,full text
+G118,database,Oil,Feature extractor,full text
+G120,database,Carbon,Direct forecaster,full text
+G126,database,Elec,Direct forecaster,full text
+G134,database,Elec,Simulator/explainer,title/abstract
+G136,database,Elec,Feature extractor,title/abstract
+G148,database,Carbon,Direct forecaster,title/abstract
+G152,database,Carbon,Feature extractor,title/abstract
+G161,database,Elec,Feature extractor,full text
+G162,database,Elec,Simulator/explainer,full text
+G165,database,Oil,Feature extractor,title/abstract
+G183,database,Cross-comm,Simulator/explainer,full text
+G195,database,Oil,Direct forecaster,title/abstract
+G227,database,Oil,Feature extractor,title/abstract
+G237,database,Elec,Direct forecaster,title/abstract
+G241,database,Elec,Feature extractor,full text
+G248,database,Oil,Feature extractor,title/abstract
+G250,database,Gas/Coal/LNG,Feature extractor,full text
+G267,database,Elec,Trading agent,title/abstract
+G271,database,Cross-comm,Feature extractor,title/abstract
+G274,database,Carbon,Direct forecaster,full text
+G275,database,Cross-comm,Data-pipeline component,full text
+G276,database,Oil,Direct forecaster,title/abstract
+G295,supplementary,Oil,Feature extractor,publisher abstract
+G296,supplementary,Carbon,Feature extractor,publisher abstract
+G297,supplementary,Carbon,Feature extractor,publisher full text
+G299,supplementary,Carbon,Direct forecaster,publisher abstract
+G301,supplementary,Carbon,Feature extractor,publisher abstract
+G302,supplementary,Elec,Trading agent,author manuscript
+G303,supplementary,Elec,Trading agent,publisher abstract
+S-chen2025,supplementary,Carbon,Direct forecaster,publisher record
+S-zhang2025,supplementary,Carbon,Feature extractor,publisher record

@@ -1,0 +1,24 @@
+﻿"The consensus scores, and the only set printed in the paper: every scored row of the audit table (Table 4 of the paper) matches this sheet. 21 audited studies. Proposed with evidence for each disagreement and confirmed by both raters on 2026-11-22, after the agreement figures were fixed, under three pre-stated rules (anchor wording prevails; lower of two defensible scores; U replaced only by a number supported by a passage in the shared report). G011 L is U, so its Sigma_R sums five dimensions. G162 (ali2026) and G118 (kaplan2023) were judged not audit-eligible at consensus. See Consensus log.",,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+ID,Record,Key,Cluster,B,S,M,L,W,R,T,A,Sigma_R,Band,Sigma_D
+S01,G126,marchesi2025,electricity,2,2,0,1,2,1,n/a,n/a,8,moderate,n/a
+S03,G014,hornek2025benchmark,electricity,1,2,0,1,2,1,n/a,n/a,7,moderate,n/a
+S04,G161,menendezmedina2024,electricity,1,0,0,1,0,1,n/a,n/a,3,low,n/a
+S05,G091,chen2026,electricity,1,0,0,0,0,1,n/a,n/a,2,low,n/a
+S06,G090,huang2026,electricity,1,0,0,0,0,1,n/a,n/a,2,low,n/a
+S07,G001,lu2024,electricity,1,0,0,0,0,1,n/a,n/a,2,low,n/a
+S08,G100,fang2023,fossil,1,2,0,0,1,1,1,0,5,moderate,1
+S10,G227,kaplan2023crudebert,fossil,1,1,0,0,0,0,n/a,n/a,2,low,n/a
+S11,G092,cui2025,fossil,1,1,0,0,1,1,1,0,4,low,1
+S12,G250,guan2022,fossil,1,0,0,0,0,1,n/a,n/a,2,low,n/a
+S13,G101,li2024,fossil,1,1,0,0,0,1,n/a,n/a,3,low,n/a
+S14,G275,krempasky2026,carbon and coupled,0,0,0,0,0,1,n/a,n/a,1,low,n/a
+S15,G120,jiang2026,carbon and coupled,1,0,0,1,0,1,n/a,n/a,3,low,n/a
+S16,G274,zhou2025,carbon and coupled,1,0,0,0,0,1,n/a,n/a,2,low,n/a
+S17,G011,xiyuan2026,carbon and coupled,1,0,0,U,0,0,0,0,1,low,0
+S18,G085,chen2026a,fossil,1,0,1,0,1,1,n/a,n/a,4,low,n/a
+S19,G094,wang2026,electricity,0,0,0,0,1,1,1,0,2,low,1
+S20,G099,xu2024,fossil,2,2,2,1,2,1,0,0,10,high,0
+S22,G241,huang2025a,electricity,1,1,0,0,2,0,n/a,n/a,4,low,n/a
+S23,G006,bui2026,electricity,2,1,0,1,2,0,n/a,n/a,6,moderate,n/a
+S24,G136,xue2025faep,electricity,2,2,0,0,0,1,n/a,n/a,5,moderate,n/a
